@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Calque_2" data-name="Calque 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 569.93 286.02">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-1, .cls-5, .cls-7, .cls-10 {
+        stroke: #fff;
+      }
+
+      .cls-1, .cls-11 {
+        fill: #f1865d;
+      }
+
+      .cls-2 {
+        stroke: #2fac66;
+      }
+
+      .cls-2, .cls-4, .cls-5, .cls-6, .cls-12, .cls-7, .cls-8, .cls-10 {
+        fill: none;
+      }
+
+      .cls-2, .cls-4, .cls-6, .cls-8, .cls-9 {
+        stroke-width: 4px;
+      }
+
+      .cls-13 {
+        fill: #434d5b;
+      }
+
+      .cls-3 {
+        fill: url(#CheckerBackground);
+      }
+
+      .cls-3, .cls-7 {
+        stroke-width: 3px;
+      }
+
+      .cls-3, .cls-9 {
+        stroke: #1d1d1b;
+      }
+
+      .cls-4 {
+        stroke-dasharray: 13.21 13.21;
+      }
+
+      .cls-4, .cls-8 {
+        stroke: #39a8e0;
+      }
+
+      .cls-14 {
+        fill: #1d1d1b;
+      }
+
+      .cls-15 {
+        fill: #fff;
+      }
+
+      .cls-16 {
+        fill: #ffed00;
+      }
+
+      .cls-6 {
+        stroke: #ffed00;
+      }
+
+      .cls-17 {
+        fill: #343b47;
+      }
+
+      .cls-18 {
+        fill: #2fac66;
+      }
+
+      .cls-19 {
+        fill: #ae0f0a;
+      }
+
+      .cls-9 {
+        fill: #333b46;
+      }
+
+      .cls-10 {
+        stroke-dasharray: 3.92 3.92;
+      }
+
+      .cls-20 {
+        fill: #e71d73;
+      }
+    </style>
+    <pattern id="CheckerBackground" x="0" y="0" width="69.33" height="69.33" patternTransform="translate(56.66 -2.26)" patternUnits="userSpaceOnUse" viewBox="0 0 69.33 69.33">
+      <g>
+        <rect class="cls-12" x="0" y="0" width="69.33" height="69.33"/>
+        <rect class="cls-17" x="34.67" y="52" width="34.67" height="34.67"/>
+        <rect class="cls-13" x="0" y="52" width="34.67" height="34.67"/>
+        <g>
+          <rect class="cls-17" x="0" y="17.33" width="34.67" height="34.67"/>
+          <rect class="cls-13" x="34.67" y="17.33" width="34.67" height="34.67"/>
+        </g>
+        <rect class="cls-17" x="34.67" y="-17.33" width="34.67" height="34.67"/>
+        <rect class="cls-13" x="0" y="-17.33" width="34.67" height="34.67"/>
+      </g>
+    </pattern>
+  </defs>
+  <g id="Calque_1-2" data-name="Calque 1">
+    <rect class="cls-3" x="1.5" y="1.5" width="566.93" height="283.02" rx="14.15" ry="14.15"/>
+    <line class="cls-7" x1="284.96" y1="212.29" x2="265.52" y2="251.02"/>
+    <line class="cls-7" x1="284.96" y1="212.29" x2="328.3" y2="212.29"/>
+    <line class="cls-7" x1="284.96" y1="212.12" x2="284.96" y2="168.78"/>
+    <g id="PlayerCat">
+      <polygon class="cls-1" points="310.99 120.63 318.66 115.63 321.11 105.55 324.11 106.37 321.44 116.41 311.58 123.3 310.99 120.63"/>
+      <path class="cls-1" d="M313.71,145.14c-16.22,2-32.45,4.01-48.67,6.01-1.78.22-3.55.44-5.33.66v-39.33l54,5.33v27.33Z"/>
+      <polygon class="cls-11" points="266.49 145.69 262.6 161.03 266.49 162.03 270.6 145.69 266.49 145.69"/>
+      <polygon class="cls-11" points="273.16 147.69 275.93 147.14 277.82 158.81 275.16 158.81 273.16 147.69"/>
+      <polygon class="cls-11" points="297.82 145.69 302.38 145.69 304.71 156.81 300.49 156.81 297.82 145.69"/>
+      <polygon class="cls-11" points="305.6 144.92 308.71 144.03 315.38 152.97 312.6 153.86 305.6 144.92"/>
+      <polygon class="cls-1" points="249.82 119.25 267.16 119.25 273.6 110.81 273.6 93.58 267.27 100.47 256.05 100.69 251.82 93.58 249.05 101.69 249.05 107.69 245.82 113.92 249.82 119.25"/>
+      <circle class="cls-15" cx="254.77" cy="106.69" r="2.83"/>
+      <circle class="cls-15" cx="265.54" cy="107.64" r="2.83"/>
+      <circle class="cls-14" cx="253.55" cy="106.31" r="1.21"/>
+      <circle class="cls-14" cx="266.58" cy="107.52" r="1.21"/>
+      <path class="cls-20" d="M258.98,114.24c-.09.7-.69,1.24-1.38,1.25-.72.02-1.35-.52-1.45-1.25h2.83Z"/>
+      <path class="cls-1" d="M253.84,112.06c-.19,1.46.85,2.57,1.75,2.58.91.01,1.89-.33,2.02-1.89"/>
+      <path class="cls-1" d="M261.37,112.06c.19,1.46-.85,2.57-1.75,2.58-.91.01-1.89-.33-2.02-1.89"/>
+    </g>
+    <g>
+      <path class="cls-8" d="M236.15,212.12s1.84,1.27,5.13,3.1"/>
+      <path class="cls-4" d="M253.19,220.9c16.87,6.84,43.9,12.95,70.14-1.74"/>
+      <path class="cls-8" d="M328.95,215.68c1.62-1.1,3.23-2.29,4.83-3.57"/>
+    </g>
+    <g>
+      <line class="cls-2" x1="248.19" y1="132.14" x2="209.69" y2="132.14"/>
+      <polygon class="cls-18" points="211.44 126.15 201.08 132.14 211.44 138.12 211.44 126.15"/>
+    </g>
+    <rect class="cls-9" x="166.41" y="87.82" width="22.22" height="39.4" rx="3.39" ry="3.39"/>
+    <rect class="cls-19" x="169.53" y="100.06" width="15.09" height="15.09"/>
+    <g>
+      <line class="cls-5" x1="242.41" y1="105.55" x2="240.41" y2="105.55"/>
+      <line class="cls-10" x1="236.49" y1="105.55" x2="199.26" y2="105.55"/>
+      <line class="cls-5" x1="197.3" y1="105.55" x2="195.3" y2="105.55"/>
+    </g>
+    <g>
+      <line class="cls-6" x1="286.71" y1="99.78" x2="286.71" y2="61.28"/>
+      <polygon class="cls-16" points="292.7 63.03 286.71 52.67 280.73 63.03 292.7 63.03"/>
+    </g>
+  </g>
+</svg>

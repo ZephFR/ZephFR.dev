@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Calque_2" data-name="Calque 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 569.93 286.02">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #f1865d;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-1, .cls-10 {
+        stroke: #fff;
+      }
+
+      .cls-11 {
+        fill: #434d5b;
+      }
+
+      .cls-2 {
+        fill: url(#CheckerBackground);
+      }
+
+      .cls-2, .cls-7 {
+        stroke: #1d1d1b;
+        stroke-width: 3px;
+      }
+
+      .cls-3, .cls-4, .cls-12, .cls-5, .cls-6, .cls-8, .cls-9 {
+        fill: none;
+      }
+
+      .cls-3, .cls-5 {
+        stroke: #f1865d;
+        stroke-width: 4px;
+      }
+
+      .cls-13 {
+        fill: #1d1d1b;
+      }
+
+      .cls-14, .cls-7 {
+        fill: #fff;
+      }
+
+      .cls-4, .cls-6, .cls-9 {
+        stroke: #39a8e0;
+        stroke-width: 2px;
+      }
+
+      .cls-5 {
+        stroke-dasharray: 12.18 12.18;
+      }
+
+      .cls-6 {
+        stroke-dasharray: 12.89 12.89;
+      }
+
+      .cls-15 {
+        fill: #343b47;
+      }
+
+      .cls-8 {
+        stroke: #6b8698;
+        stroke-width: 12px;
+      }
+
+      .cls-9 {
+        stroke-dasharray: 12.27 12.27;
+      }
+
+      .cls-10 {
+        fill: #36a9e1;
+      }
+
+      .cls-16 {
+        fill: #e71d73;
+      }
+    </style>
+    <pattern id="CheckerBackground" x="0" y="0" width="69.33" height="69.33" patternTransform="translate(-12.67 -210.26)" patternUnits="userSpaceOnUse" viewBox="0 0 69.33 69.33">
+      <g>
+        <rect class="cls-12" x="0" y="0" width="69.33" height="69.33"/>
+        <rect class="cls-15" x="34.67" y="52" width="34.67" height="34.67"/>
+        <rect class="cls-11" x="0" y="52" width="34.67" height="34.67"/>
+        <g>
+          <rect class="cls-15" x="0" y="17.33" width="34.67" height="34.67"/>
+          <rect class="cls-11" x="34.67" y="17.33" width="34.67" height="34.67"/>
+        </g>
+        <rect class="cls-15" x="34.67" y="-17.33" width="34.67" height="34.67"/>
+        <rect class="cls-11" x="0" y="-17.33" width="34.67" height="34.67"/>
+      </g>
+    </pattern>
+  </defs>
+  <g id="Calque_1-2" data-name="Calque 1">
+    <rect class="cls-2" x="1.5" y="1.5" width="566.93" height="283.02" rx="14.15" ry="14.15"/>
+    <polyline class="cls-8" points="194.33 2.99 194.33 147.08 299.66 147.4"/>
+    <g>
+      <line class="cls-4" x1="96.13" y1="69.41" x2="96.13" y2="75.41"/>
+      <path class="cls-9" d="M96.13,87.68v66.6s-4.94,85.38,98.19,85.38h105.33s84.03-8.72,84.47-88.16c.17-29.78.21-46.57.2-55.94"/>
+      <path class="cls-4" d="M384.31,89.44c-.05-7.96-.17-4.43-.17-4.43,0,0,.51-2.62,2.11-5.6"/>
+      <path class="cls-6" d="M395.88,71.43c1.03-.26,2.15-.41,3.36-.43,8.06-.17,28.39-.42,41.72-.58"/>
+      <path class="cls-4" d="M447.42,70.34c3.69-.04,6-.07,6-.07"/>
+    </g>
+    <g id="PlayerTopCat">
+      <polygon class="cls-1" points="464.54 57 466.56 80.18 428.8 74.34 426.1 62.78 464.54 57"/>
+      <polygon class="cls-1" points="479.08 80.16 479.08 62.83 470.63 56.38 453.41 56.38 460.3 62.72 460.52 73.94 453.41 78.16 461.52 80.94 467.52 80.94 473.75 84.16 479.08 80.16"/>
+      <circle class="cls-14" cx="466.52" cy="75.21" r="2.83"/>
+      <circle class="cls-14" cx="467.47" cy="64.44" r="2.83"/>
+      <circle class="cls-13" cx="466.14" cy="76.43" r="1.21"/>
+      <circle class="cls-13" cx="467.35" cy="63.41" r="1.21"/>
+      <path class="cls-16" d="M474.07,71c.7.09,1.24.69,1.25,1.38.02.72-.52,1.35-1.25,1.45v-2.83Z"/>
+      <path class="cls-1" d="M471.88,76.15c1.46.19,2.57-.85,2.58-1.75.01-.91-.33-1.89-1.89-2.02"/>
+      <path class="cls-1" d="M471.88,68.61c1.46-.19,2.57.85,2.58,1.75.01.91-.33,1.89-1.89,2.02"/>
+      <polygon class="cls-1" points="428.23 67.55 428.95 69.05 421.79 73.72 414.84 69.94 416.51 65.1 418.12 66.22 416.9 69.05 421.62 71.6 428.23 67.55"/>
+    </g>
+    <g id="CloneTopCat">
+      <polygon class="cls-10" points="464.54 57 466.56 80.18 428.8 74.34 426.1 62.78 464.54 57"/>
+      <polygon class="cls-10" points="479.08 80.16 479.08 62.83 470.63 56.38 453.41 56.38 460.3 62.72 460.52 73.94 453.41 78.16 461.52 80.94 467.52 80.94 473.75 84.16 479.08 80.16"/>
+      <circle class="cls-14" cx="466.52" cy="75.21" r="2.83"/>
+      <circle class="cls-14" cx="467.47" cy="64.44" r="2.83"/>
+      <circle class="cls-13" cx="466.14" cy="76.43" r="1.21"/>
+      <circle class="cls-13" cx="467.35" cy="63.41" r="1.21"/>
+      <path class="cls-16" d="M474.07,71c.7.09,1.24.69,1.25,1.38.02.72-.52,1.35-1.25,1.45v-2.83Z"/>
+      <path class="cls-10" d="M471.88,76.15c1.46.19,2.57-.85,2.58-1.75.01-.91-.33-1.89-1.89-2.02"/>
+      <path class="cls-10" d="M471.88,68.61c1.46-.19,2.57.85,2.58,1.75.01.91-.33,1.89-1.89,2.02"/>
+      <polygon class="cls-10" points="428.23 67.55 428.95 69.05 421.79 73.72 414.84 69.94 416.51 65.1 418.12 66.22 416.9 69.05 421.62 71.6 428.23 67.55"/>
+    </g>
+    <g>
+      <line class="cls-3" x1="96.13" y1="69.41" x2="96.19" y2="75.41"/>
+      <path class="cls-5" d="M96.32,87.59l.99,95.79s5.37,73.74,97.01,73.74c103.14,0,179.53-.33,179.53-.33,0,0,63.83,1.63,61.94-50-.83-22.65.13-38.45.13-38.45,0,0,2.67-13.76,15.11-14.02,8.13-.17,28.76-.43,42.09-.59"/>
+      <path class="cls-3" d="M499.21,153.66c3.69-.04,6-.07,6-.07"/>
+    </g>
+    <g id="PlayerTopCat-2" data-name="PlayerTopCat">
+      <polygon class="cls-1" points="516.34 140.32 518.35 163.5 480.6 157.66 477.9 146.1 516.34 140.32"/>
+      <polygon class="cls-1" points="530.88 163.48 530.88 146.15 522.43 139.7 505.21 139.7 512.1 146.04 512.32 157.26 505.21 161.48 513.32 164.26 519.32 164.26 525.54 167.48 530.88 163.48"/>
+      <circle class="cls-14" cx="518.32" cy="158.53" r="2.83"/>
+      <circle class="cls-14" cx="519.26" cy="147.76" r="2.83"/>
+      <circle class="cls-13" cx="517.93" cy="159.75" r="1.21"/>
+      <circle class="cls-13" cx="519.15" cy="146.73" r="1.21"/>
+      <path class="cls-16" d="M525.86,154.32c.7.09,1.24.69,1.25,1.38.02.72-.52,1.35-1.25,1.45v-2.83Z"/>
+      <path class="cls-1" d="M523.68,159.47c1.46.19,2.57-.85,2.58-1.75.01-.91-.33-1.89-1.89-2.02"/>
+      <path class="cls-1" d="M523.68,151.93c1.46-.19,2.57.85,2.58,1.75.01.91-.33,1.89-1.89,2.02"/>
+      <polygon class="cls-1" points="480.03 150.87 480.75 152.37 473.58 157.04 466.64 153.26 468.31 148.42 469.92 149.54 468.7 152.37 473.42 154.92 480.03 150.87"/>
+    </g>
+    <circle class="cls-7" cx="96.13" cy="67.27" r="7.09"/>
+  </g>
+</svg>

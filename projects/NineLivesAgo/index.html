@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Nine Lives Ago — Unity, C#, ICAN × MSI Game Jam — Maël Perrot">
+<title>Nine Lives Ago — ZephFR.dev</title>
+<link rel="icon" href="../../img/thumbnail.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style/style.css">
+<link rel="stylesheet" href="nine-lives-ago.css">
+<script defer src="config.js">
+</script>
+<script defer src="cat-art.js">
+</script>
+<script defer src="nine-lives-ago.js">
+</script>
+</head>
+<body class="nla-page">
+<header class="project-topbar section-shell">
+<a class="site-logo" href="../../index.html#home">ZephFR<span>.</span>dev</a>
+<a class="back-link" href="../../index.html#projects">
+<span data-fr="← Retour aux projets" data-en="← Back to projects">← Retour aux projets</span>
+</a>
+<div class="language-switch" role="group" aria-label="Language / Langue">
+<button class="lang-button" type="button" data-lang="fr" aria-pressed="true">FR</button>
+<span>/</span>
+<button class="lang-button" type="button" data-lang="en" aria-pressed="false">EN</button>
+</div>
+</header>
+<main>
+<section class="project-hero section-shell">
+<p class="eyebrow" data-fr="UNITY · C# · GAME JAM" data-en="UNITY · C# · GAME JAM">UNITY · C# · GAME JAM</p>
+<h1>Nine Lives Ago<span class="dot">.</span>
+</h1>
+<div class="award-tag">
+<span data-fr="1ʳᵉ place — ICAN × MSI Game Jam" data-en="1st Place — ICAN × MSI Game Jam">1ʳᵉ place — ICAN × MSI Game Jam</span>
+</div>
+<p class="hero-lead" data-fr="Un jeu de réflexion à la première personne dans lequel chaque vie devient un allié pour la suivante." data-en="A first-person puzzle game where each life becomes an ally for the next.">Un jeu de réflexion à la première personne dans lequel chaque vie devient un allié pour la suivante.</p>
+<div class="hero-media" id="gameplay-media">
+<img src="img/gameplay-poster.jpg" alt="Nine Lives Ago — Game Jam build">
+<div class="poster-caption">
+<span data-fr="Capture du jeu — version originale du Game Jam" data-en="Gameplay screenshot — original Game Jam build">Capture du jeu — version originale du Game Jam</span>
+</div>
+</div>
+<div class="facts">
+<div>
+<small data-fr="RÔLE" data-en="ROLE">RÔLE</small>
+<strong data-fr="Game Programmer" data-en="Game Programmer">Game Programmer</strong>
+</div>
+<div>
+<small data-fr="MOTEUR" data-en="ENGINE">MOTEUR</small>
+<strong data-fr="Unity · C#" data-en="Unity · C#">Unity · C#</strong>
+</div>
+<div>
+<small data-fr="ÉQUIPE" data-en="TEAM">ÉQUIPE</small>
+<strong data-fr="KiviK" data-en="KiviK">KiviK</strong>
+</div>
+<div>
+<small data-fr="CONTEXTE" data-en="CONTEXT">CONTEXTE</small>
+<strong data-fr="ICAN × MSI Game Jam" data-en="ICAN × MSI Game Jam">ICAN × MSI Game Jam</strong>
+</div>
+</div>
+<div class="actions">
+<a href="#technical" class="project-button primary">
+<span data-fr="Découvrir mes contributions ↓" data-en="Explore my contributions ↓">Découvrir mes contributions ↓</span>
+</a>
+<a href="#media" class="project-button secondary">
+<span data-fr="Prix et interviews ↓" data-en="Awards &amp; interviews ↓">Prix et interviews ↓</span>
+</a>
+</div>
+</section>
+<section class="section-shell project-section" id="overview">
+<p class="eyebrow" data-fr="01 / PRÉSENTATION" data-en="01 / OVERVIEW">01 / PRÉSENTATION</p>
+<h2 data-fr="Le projet" data-en="The project">Le projet</h2>
+<p data-fr="Le joueur dispose de neuf vies. Pendant un cycle de 30 secondes, ses déplacements, ses actions et sa voix sont enregistrés. À la vie suivante, un clone reproduit la séquence précédente tandis que le joueur peut suivre un nouveau parcours. Jusqu’à huit clones peuvent ainsi coopérer avec lui pour résoudre les énigmes." data-en="The player has nine lives. During a 30-second cycle, their movement, actions and voice are recorded. In the next life, a clone reproduces the previous sequence while the player can take a new route. Up to eight clones can cooperate with the player to solve puzzles.">Le joueur dispose de neuf vies. Pendant un cycle de 30 secondes, ses déplacements, ses actions et sa voix sont enregistrés. À la vie suivante, un clone reproduit la séquence précédente tandis que le joueur peut suivre un nouveau parcours. Jusqu’à huit clones peuvent ainsi coopérer avec lui pour résoudre les énigmes.</p>
+<div class="project-note">
+<strong data-fr="Ma contribution" data-en="My contribution">Ma contribution</strong>
+<p data-fr="J’ai développé le système d’enregistrement et de replay, la gestion des clones, la capture et la restitution de la voix, l’animation procédurale de la queue et le contrôleur du joueur." data-en="I developed the recording and replay system, clone lifecycle, voice capture and playback, procedural tail animation and player controller.">J’ai développé le système d’enregistrement et de replay, la gestion des clones, la capture et la restitution de la voix, l’animation procédurale de la queue et le contrôleur du joueur.</p>
+</div>
+</section>
+<section class="section-shell project-section" id="technical">
+<p class="eyebrow" data-fr="02 / CONTRIBUTIONS" data-en="02 / CONTRIBUTIONS">02 / CONTRIBUTIONS</p>
+<h2 data-fr="Mes contributions techniques" data-en="My technical contributions">Mes contributions techniques</h2>
+<div class="quick-links">
+<a href="#replay" class="">
+<span data-fr="Replay ↗" data-en="Replay ↗">Replay ↗</span>
+</a>
+<a href="#voice" class="">
+<span data-fr="Voix &amp; animation ↗" data-en="Voice &amp; animation ↗">Voix &amp; animation ↗</span>
+</a>
+<a href="#controller" class="">
+<span data-fr="Contrôleur ↗" data-en="Controller ↗">Contrôleur ↗</span>
+</a>
+</div>
+<article id="replay" class="breakdown nla-breakdown">
+<div class="breakdown-copy">
+<span class="chapter" data-fr="01 / REPLAY SYSTEM" data-en="01 / REPLAY SYSTEM">01 / REPLAY SYSTEM</span>
+<h3 data-fr="Enregistrement &amp; replay" data-en="Recording &amp; replay">Enregistrement &amp; replay</h3>
+<p data-fr="À chaque cycle terminé, Recorder conserve une copie des données de la vie, instancie un clone si la limite de huit n’est pas atteinte, puis relance les enregistrements existants. La file courante est vidée pour la vie suivante." data-en="At the end of each cycle, Recorder preserves a copy of the life’s data, instantiates a clone if the eight-clone limit has not been reached, and restarts the existing recordings. The current queue is cleared for the next life.">À chaque cycle terminé, Recorder conserve une copie des données de la vie, instancie un clone si la limite de huit n’est pas atteinte, puis relance les enregistrements existants. La file courante est vidée pour la vie suivante.</p>
+<div class="cycles">
+<figure>
+<img src="svg/RecordingCycle01.svg" alt="" loading="lazy">
+<figcaption>
+<strong data-fr="Vie 1" data-en="Life 1">Vie 1</strong>
+<span data-fr="Enregistrement des actions du joueur." data-en="The player records their actions.">Enregistrement des actions du joueur.</span>
+</figcaption>
+</figure>
+<figure>
+<img src="svg/RecordingCycle02.svg" alt="" loading="lazy">
+<figcaption>
+<strong data-fr="Vie 2" data-en="Life 2">Vie 2</strong>
+<span data-fr="Le premier clone rejoue la vie précédente." data-en="The first clone replays the previous life.">Le premier clone rejoue la vie précédente.</span>
+</figcaption>
+</figure>
+<figure>
+<img src="svg/RecordingCycle03.svg" alt="" loading="lazy">
+<figcaption>
+<strong data-fr="Vie 3" data-en="Life 3">Vie 3</strong>
+<span data-fr="Les clones s’accumulent à chaque cycle." data-en="Clones accumulate with each cycle.">Les clones s’accumulent à chaque cycle.</span>
+</figcaption>
+</figure>
+</div>
+<div class="legend">
+<span>
+<i class="swatch" style="--swatch:#F1865D">
+</i>
+<span data-fr="Joueur actif" data-en="Active player">Joueur actif</span>
+</span>
+<span>
+<i class="swatch" style="--swatch:#36A9E1">
+</i>
+<span data-fr="Clone" data-en="Clone">Clone</span>
+</span>
+</div>
+<div class="split">
+<div>
+<h4 data-fr="Capturer un état" data-en="Capturing a state">Capturer un état</h4>
+<p data-fr="Dans LateUpdate(), le contrôleur crée un PlayerReplayData et l’ajoute à la file d’enregistrement. Chaque état conserve les informations nécessaires pour reconstruire les déplacements et les actions." data-en="In LateUpdate(), the controller creates a PlayerReplayData and appends it to the recording queue. Each snapshot holds the information needed to reconstruct movement and actions.">Dans LateUpdate(), le contrôleur crée un PlayerReplayData et l’ajoute à la file d’enregistrement. Chaque état conserve les informations nécessaires pour reconstruire les déplacements et les actions.</p>
+<ul class="state-list">
+<li>
+<i class="swatch" style="--swatch:#fff">
+</i>
+<span data-fr="Position" data-en="Position">Position</span>
+<code>Vector3</code>
+</li>
+<li>
+<i class="swatch" style="--swatch:#36a9e1">
+</i>
+<span data-fr="Rotation du corps" data-en="Body rotation">Rotation du corps</span>
+<code>Quaternion</code>
+</li>
+<li>
+<i class="swatch" style="--swatch:#2fac66">
+</i>
+<span data-fr="Norme de la vitesse" data-en="Velocity magnitude">Norme de la vitesse</span>
+<code>float</code>
+</li>
+<li>
+<i class="swatch" style="--swatch:#ffdf00">
+</i>
+<span data-fr="Indicateur de saut" data-en="Jump flag">Indicateur de saut</span>
+<code>bool</code>
+</li>
+<li>
+<i class="swatch" style="--swatch:#fff">
+</i>
+<span data-fr="Objet interagi (ligne pointillée)" data-en="Interacted object (dashed line)">Objet interagi (ligne pointillée)</span>
+<code>IInteractible</code>
+</li>
+</ul>
+<p class="fineprint" data-fr="La référence d’interaction est consommée puis effacée à la capture. Le clone peut rappeler OnInteract() sur l’objet enregistré." data-en="The interaction reference is consumed and cleared during capture. The clone can call OnInteract() on the recorded object.">La référence d’interaction est consommée puis effacée à la capture. Le clone peut rappeler OnInteract() sur l’objet enregistré.</p>
+</div>
+<figure>
+<img src="svg/PlayerStateCapture.svg" alt="Les cinq propriétés d’un état du joueur." data-alt-fr="Les cinq propriétés d’un état du joueur." data-alt-en="Five properties of a player snapshot." loading="lazy">
+<figcaption data-fr="Les cinq propriétés d’un état du joueur." data-en="Five properties of a player snapshot.">Les cinq propriétés d’un état du joueur.</figcaption>
+</figure>
+</div>
+<h4 class="subhead" data-fr="Une file originale, une file de lecture" data-en="An original queue and a playback queue">Une file originale, une file de lecture</h4>
+<p data-fr="La classe Recording conserve originalQueue et crée replayQueue à partir de celle-ci. La seconde file est consommée dans l’ordre FIFO, tandis que la première reste intacte pour permettre de recommencer." data-en="The Recording class preserves originalQueue and creates replayQueue from it. The second queue is consumed in FIFO order, while the first remains intact so playback can restart.">La classe Recording conserve originalQueue et crée replayQueue à partir de celle-ci. La seconde file est consommée dans l’ordre FIFO, tandis que la première reste intacte pour permettre de recommencer.</p>
+<div class="demo-card" id="queue-demo">
+<div class="demo-head">
+<strong data-fr="Deux files, une séquence" data-en="Two queues, one sequence">Deux files, une séquence</strong>
+<span data-fr="Simulation interactive" data-en="Interactive simulation">Simulation interactive</span>
+</div>
+<svg id="replay-scene" viewBox="0 0 660 220" role="img" aria-label="Replay visualization">
+<defs>
+<pattern id="replay-check" width="48" height="48" patternUnits="userSpaceOnUse">
+<rect width="48" height="48" fill="#303744"/>
+<path d="M0 0H24V24H0ZM24 24H48V48H24Z" fill="#414957"/>
+</pattern>
+</defs>
+<rect width="660" height="220" fill="url(#replay-check)"/>
+<path d="M0 184H660" stroke="#9aa8b2" stroke-width="2"/>
+<path id="replay-path" d="M58 184H166L274 112L382 144L490 184H600" fill="none" stroke="#36a9e1" stroke-dasharray="6 6" stroke-width="2"/>
+<g id="ghosts">
+</g>
+<g id="live-cat">
+</g>
+</svg>
+<div class="legend">
+<span>
+<i class="swatch" style="--swatch:#667285">
+</i>
+<span data-fr="États enregistrés" data-en="Recorded states">États enregistrés</span>
+</span>
+<span>
+<i class="swatch" style="--swatch:#36a9e1">
+</i>
+<span data-fr="Clone en cours de replay" data-en="Replaying clone">Clone en cours de replay</span>
+</span>
+</div>
+<div class="metrics">
+<div>
+<small data-fr="État appliqué" data-en="Applied frame">État appliqué</small>
+<output id="frame-stat">—</output>
+</div>
+<div>
+<small data-fr="Norme de vitesse" data-en="Speed magnitude">Norme de vitesse</small>
+<output id="velocity-stat">—</output>
+</div>
+<div>
+<small data-fr="Indicateur de saut" data-en="Jump flag">Indicateur de saut</small>
+<output id="jump-stat">—</output>
+</div>
+</div>
+<strong data-fr="File originale — conservée" data-en="Original queue — preserved">File originale — conservée</strong>
+<div class="queue" id="original-queue">
+</div>
+<strong data-fr="File de replay — consommée" data-en="Replay queue — consumed">File de replay — consommée</strong>
+<div class="queue replay" id="replay-queue">
+</div>
+<div class="demo-actions">
+<button id="next-frame" type="button">
+<span data-fr="État suivant →" data-en="Next frame →">État suivant →</span>
+</button>
+<button id="restart-replay" type="button" class="secondary">
+<span data-fr="↺ Recommencer" data-en="↺ Restart">↺ Recommencer</span>
+</button>
+</div>
+<p class="fineprint" data-fr="Au redémarrage, la première donnée est lue sans être retirée (Peek). Chaque étape suivante retire une donnée (Dequeue). Les six états de cette simulation sont fictifs ; Unity enregistre et rejoue un état par frame rendue." data-en="On restart, the first snapshot is read without removal (Peek). Each subsequent step removes one snapshot (Dequeue). The six sample states are illustrative; Unity captures and replays one snapshot per rendered frame.">Au redémarrage, la première donnée est lue sans être retirée (Peek). Chaque étape suivante retire une donnée (Dequeue). Les six états de cette simulation sont fictifs ; Unity enregistre et rejoue un état par frame rendue.</p>
+</div>
+<div>
+<h4 class="subhead" data-fr="Séparer les données du comportement" data-en="Separating data from behaviour">Séparer les données du comportement</h4>
+<p data-fr="J’ai conçu ReplayData et ReplayObject comme des classes abstraites. Recording gère les files et délègue l’application d’un état à SetDataForFrame(). PlayerReplayObject interprète les données propres au joueur." data-en="I designed ReplayData and ReplayObject as abstract classes. Recording manages queues and delegates state application to SetDataForFrame(). PlayerReplayObject interprets the player-specific data.">J’ai conçu ReplayData et ReplayObject comme des classes abstraites. Recording gère les files et délègue l’application d’un état à SetDataForFrame(). PlayerReplayObject interprète les données propres au joueur.</p>
+<div class="arch">
+<div class="arch-node arch-root">
+<code>Recording</code>
+<small data-fr="Gestion des files et du replay" data-en="Queue and playback management">Gestion des files et du replay</small>
+</div>
+<div class="arch-arrow">↓ <span data-fr="utilise" data-en="uses">utilise</span> ↓</div>
+<div class="arch-columns">
+<div>
+<div class="arch-node arch-orange">
+<code>ReplayData</code>
+<small data-fr="Classe abstraite · position" data-en="Abstract class · position">Classe abstraite · position</small>
+</div>
+<div class="arch-arrow">↑ <span data-fr="hérite de" data-en="inherits from">hérite de</span>
+</div>
+<div class="arch-node arch-orange">
+<code>PlayerReplayData</code>
+<small data-fr="État du joueur" data-en="Player snapshot">État du joueur</small>
+</div>
+<div class="arch-arrow">↑ <span data-fr="hérite aussi de ReplayData" data-en="also inherits from ReplayData">hérite aussi de ReplayData</span></div>
+<div class="arch-node arch-future">
+<code>ObjectReplayData</code>
+<small data-fr="Autre type de données" data-en="Additional data type">Autre type de données</small>
+</div>
+</div>
+<div>
+<div class="arch-node arch-blue">
+<code>ReplayObject</code>
+<small data-fr="Classe abstraite" data-en="Abstract class">Classe abstraite</small>
+</div>
+<div class="arch-arrow">↑ <span data-fr="hérite de" data-en="inherits from">hérite de</span>
+</div>
+<div class="arch-node arch-blue">
+<code>PlayerReplayObject</code>
+<small data-fr="Applique les états · Animator" data-en="Applies snapshots · Animator">Applique les états · Animator</small>
+</div>
+</div>
+</div>
+</div>
+<p class="fineprint" data-fr="ObjectReplayData illustre une extension possible ; aucun comportement de replay correspondant n’est présenté ici." data-en="ObjectReplayData illustrates a possible extension; no corresponding playback behaviour is presented here.">ObjectReplayData illustre une extension possible ; aucun comportement de replay correspondant n’est présenté ici.</p>
+</div>
+</div>
+</article>
+<article id="voice" class="breakdown nla-breakdown">
+<div class="breakdown-copy">
+<span class="chapter" data-fr="02 / AUDIO" data-en="02 / AUDIO">02 / AUDIO</span>
+<h3 data-fr="Voix &amp; animation procédurale" data-en="Voice &amp; procedural animation">Voix &amp; animation procédurale</h3>
+<div class="split">
+<div>
+<h4 data-fr="Capture et restitution de la voix" data-en="Voice capture and playback">Capture et restitution de la voix</h4>
+<p data-fr="J’ai utilisé le microphone de Unity pour enregistrer un buffer de 30 secondes à 44,1 kHz par défaut. Lors d’un arrêt anticipé, la position du dernier échantillon permet de copier uniquement les échantillons capturés dans un nouvel AudioClip." data-en="I used Unity’s microphone API to allocate a 30-second recording buffer at 44.1 kHz by default. When recording stops early, the sample position allows only captured samples to be copied into a new AudioClip.">J’ai utilisé le microphone de Unity pour enregistrer un buffer de 30 secondes à 44,1 kHz par défaut. Lors d’un arrêt anticipé, la position du dernier échantillon permet de copier uniquement les échantillons capturés dans un nouvel AudioClip.</p>
+<p data-fr="Chaque clone reçoit son propre clip audio et le rejoue au redémarrage de sa séquence. Une variation aléatoire du pitch entre 0,7 et 1,25 est définie par enregistrement." data-en="Each clone receives its own audio clip and replays it when its sequence restarts. A random pitch between 0.7 and 1.25 is assigned per recording.">Chaque clone reçoit son propre clip audio et le rejoue au redémarrage de sa séquence. Une variation aléatoire du pitch entre 0,7 et 1,25 est définie par enregistrement.</p>
+</div>
+<figure>
+<img src="svg/MicrophoneCapture.svg" alt="Capture, suppression de la partie inutilisée du buffer et restitution par le clone." data-alt-fr="Capture, suppression de la partie inutilisée du buffer et restitution par le clone." data-alt-en="Capture, trimming the unused buffer region and clone playback." loading="lazy">
+<figcaption data-fr="Capture, suppression de la partie inutilisée du buffer et restitution par le clone." data-en="Capture, trimming the unused buffer region and clone playback.">Capture, suppression de la partie inutilisée du buffer et restitution par le clone.</figcaption>
+</figure>
+</div>
+<h4 class="subhead" data-fr="De l’amplitude sonore au mouvement" data-en="From audio amplitude to movement">De l’amplitude sonore au mouvement</h4>
+<p data-fr="Le script récupère 256 échantillons de la sortie de l’AudioSource et calcule leur amplitude RMS. La valeur obtenue est multipliée par une sensibilité, ajoutée à 1, puis bornée par une échelle maximale. Une interpolation Vector3.Lerp adoucit les variations." data-en="The script reads 256 samples from the AudioSource output and calculates their RMS amplitude. The result is multiplied by sensitivity, added to 1, and clamped to a maximum scale. Vector3.Lerp smooths changes.">Le script récupère 256 échantillons de la sortie de l’AudioSource et calcule leur amplitude RMS. La valeur obtenue est multipliée par une sensibilité, ajoutée à 1, puis bornée par une échelle maximale. Une interpolation Vector3.Lerp adoucit les variations.</p>
+<div class="demo-card" id="tail-demo">
+<div class="demo-head">
+<strong data-fr="Animation réactive au son" data-en="Audio-reactive animation">Animation réactive au son</strong>
+<span data-fr="Simulation interactive" data-en="Interactive simulation">Simulation interactive</span>
+</div>
+<svg id="tail-scene" viewBox="0 0 660 280" role="img" aria-label="Audio reactive tail visualization">
+<defs>
+<pattern id="tail-check" width="48" height="48" patternUnits="userSpaceOnUse">
+<rect width="48" height="48" fill="#303744"/>
+<path d="M0 0H24V24H0ZM24 24H48V48H24Z" fill="#414957"/>
+</pattern>
+</defs>
+<rect width="660" height="280" fill="url(#tail-check)"/>
+<rect x="20" y="18" width="620" height="74" rx="8" fill="#252c39" stroke="#748091"/>
+<path d="M30 55H630" stroke="#748091"/>
+<polyline id="waveform" fill="none" stroke="#f1865d" stroke-width="2"/>
+<g id="tail-reference">
+</g>
+<g id="tail-active">
+</g>
+<path d="M285 203H355l-9-6m9 6l-9 6" stroke="#f1865d" stroke-width="3" fill="none"/>
+</svg>
+<div class="legend">
+<span>
+<i class="swatch" style="--swatch:#36a9e1">
+</i>
+<span data-fr="Clone de référence / clone animé" data-en="Reference clone / animated clone">Clone de référence / clone animé</span>
+</span>
+</div>
+<div class="metrics">
+<div>
+<small data-fr="RMS (256 échantillons)" data-en="RMS (256 samples)">RMS (256 échantillons)</small>
+<output id="rms-stat">—</output>
+</div>
+<div>
+<small data-fr="Échelle cible" data-en="Target scale">Échelle cible</small>
+<output id="target-stat">—</output>
+</div>
+<div>
+<small data-fr="Échelle interpolée" data-en="Smoothed scale">Échelle interpolée</small>
+<output id="scale-stat">—</output>
+</div>
+</div>
+<label for="amplitude">
+<span data-fr="Amplitude du signal" data-en="Signal amplitude">Amplitude du signal</span>
+<output id="amplitude-value">0.08</output>
+</label>
+<input id="amplitude" type="range" min="0" max="0.22" step="0.005" value="0.08">
+<label for="sensitivity">
+<span data-fr="Sensibilité" data-en="Sensitivity">Sensibilité</span>
+<output id="sensitivity-value">10</output>
+</label>
+<input id="sensitivity" type="range" min="0" max="15" step="0.5" value="10">
+<label for="max-scale">
+<span data-fr="Échelle maximale" data-en="Maximum scale">Échelle maximale</span>
+<output id="max-scale-value">2</output>
+</label>
+<input id="max-scale" type="range" min="1" max="2.5" step="0.1" value="2">
+<div class="demo-actions">
+<button type="button" id="tail-reset" class="secondary">
+<span data-fr="↺ Valeurs par défaut" data-en="↺ Reset defaults">↺ Valeurs par défaut</span>
+</button>
+</div>
+<p class="fineprint" data-fr="Signal synthétique : aucun accès au microphone. Le calcul RMS et l’interpolation reprennent le principe du script Unity ; le signal n’est pas extrait du jeu." data-en="Synthetic signal: no microphone access. RMS calculation and interpolation follow the Unity script’s principle; the signal is not extracted from the game.">Signal synthétique : aucun accès au microphone. Le calcul RMS et l’interpolation reprennent le principe du script Unity ; le signal n’est pas extrait du jeu.</p>
+</div>
+<div class="project-note">
+<strong data-fr="Un imprévu de rigging" data-en="Adapting to a rigging issue">Un imprévu de rigging</strong>
+<p data-fr="Initialement prévu pour la tête, l’effet a été appliqué à la base de la queue à cause d’un problème de rigging pendant le Game Jam. Le Transform étant configurable, le principe de traitement audio reste identique." data-en="Originally intended for the head, the effect was applied to the base of the tail because of a rigging issue during the Game Jam. Since the Transform is configurable, the audio processing principle remains unchanged.">Initialement prévu pour la tête, l’effet a été appliqué à la base de la queue à cause d’un problème de rigging pendant le Game Jam. Le Transform étant configurable, le principe de traitement audio reste identique.</p>
+</div>
+</div>
+</article>
+<article id="controller" class="breakdown nla-breakdown">
+<div class="breakdown-copy">
+<span class="chapter" data-fr="03 / PLAYER" data-en="03 / PLAYER">03 / PLAYER</span>
+<h3 data-fr="Contrôleur du joueur &amp; animations" data-en="Player controller &amp; animation">Contrôleur du joueur &amp; animations</h3>
+<p data-fr="J’ai développé un contrôleur à la première personne basé sur le CharacterController de Unity, avec déplacement, entrée de sprint, saut, gravité et contrôle de la caméra. Le clone ne reproduit pas les entrées : il applique directement la position et la rotation enregistrées. Les paramètres Velocity et Jump de l’Animator sont alimentés par les données enregistrées." data-en="I developed a first-person controller using Unity’s CharacterController, with movement, sprint input, jumping, gravity and camera control. Clones do not reproduce the inputs: they directly apply the recorded position and rotation. The Animator’s Velocity and Jump parameters are driven by the recorded data.">J’ai développé un contrôleur à la première personne basé sur le CharacterController de Unity, avec déplacement, entrée de sprint, saut, gravité et contrôle de la caméra. Le clone ne reproduit pas les entrées : il applique directement la position et la rotation enregistrées. Les paramètres Velocity et Jump de l’Animator sont alimentés par les données enregistrées.</p>
+</div>
+</article>
+<div class="project-note">
+<strong data-fr="Pistes d’amélioration" data-en="Future improvements">Pistes d’amélioration</strong>
+<p data-fr="Le replay avance actuellement d’un état par frame rendue : une évolution serait d’enregistrer le temps de chaque état et d’interpoler les transformations pour rendre la restitution moins dépendante du framerate." data-en="Playback currently advances one snapshot per rendered frame. A future improvement would timestamp snapshots and interpolate transforms to make playback less dependent on frame rate.">Le replay avance actuellement d’un état par frame rendue : une évolution serait d’enregistrer le temps de chaque état et d’interpoler les transformations pour rendre la restitution moins dépendante du framerate.</p>
+</div>
+</section>
+<section class="section-shell project-section" id="media">
+<p class="eyebrow" data-fr="03 / PRIX &amp; MÉDIAS" data-en="03 / AWARDS &amp; MEDIA">03 / PRIX &amp; MÉDIAS</p>
+<h2 data-fr="Prix et interviews" data-en="Awards &amp; interviews">Prix et interviews</h2>
+<div class="award-panel">
+<div class="award-number" aria-hidden="true">01</div>
+<div>
+<h3 data-fr="Première place" data-en="First place">Première place</h3>
+<strong>ICAN × MSI Game Jam</strong>
+<p data-fr="Nine Lives Ago a remporté la première place du Game Jam." data-en="Nine Lives Ago won first place at the Game Jam.">Nine Lives Ago a remporté la première place du Game Jam.</p>
+</div>
+</div>
+<p data-fr="Retrouvez les interviews de notre équipe publiées par l’ICAN." data-en="Discover our team interviews published by ICAN.">Retrouvez les interviews de notre équipe publiées par l’ICAN.</p>
+<div class="resource-list">
+<div>
+<strong>Instagram</strong>
+<p data-fr="Interview de l’équipe" data-en="Team interview">Interview de l’équipe</p>
+<a href="https://www.instagram.com/p/DgK7S6aTVHo/?hl=fr" class="project-button primary" target="_blank" rel="noopener noreferrer">
+<span data-fr="Voir l’interview ↗" data-en="Watch interview ↗">Voir l’interview ↗</span>
+</a>
+</div>
+<div>
+<strong>TikTok</strong>
+<p data-fr="Interview de l’équipe" data-en="Team interview">Interview de l’équipe</p>
+<a href="https://www.tiktok.com/@_icandesign/video/7712141879407594785" class="project-button primary" target="_blank" rel="noopener noreferrer">
+<span data-fr="Voir l’interview ↗" data-en="Watch interview ↗">Voir l’interview ↗</span>
+</a>
+</div>
+</div>
+</section>
+<section class="section-shell project-section" id="team">
+<p class="eyebrow" data-fr="04 / ÉQUIPE" data-en="04 / TEAM">04 / ÉQUIPE</p>
+<h2 data-fr="Team KiviK" data-en="Team KiviK">Team KiviK</h2>
+<p data-fr="Le nom KiviK est né d’une blague pendant le Game Jam : un pigeon particulièrement dodu, installé sur un arbre près de nous, refusait obstinément de bouger." data-en="The name KiviK came from a Game Jam inside joke: a particularly plump pigeon sitting in a nearby tree stubbornly refused to move.">Le nom KiviK est né d’une blague pendant le Game Jam : un pigeon particulièrement dodu, installé sur un arbre près de nous, refusait obstinément de bouger.</p>
+<p data-fr="Nine Lives Ago est un projet collectif. Les sections techniques ci-dessus décrivent mes contributions personnelles." data-en="Nine Lives Ago is a team project. The technical sections above describe my personal contributions.">Nine Lives Ago est un projet collectif. Les sections techniques ci-dessus décrivent mes contributions personnelles.</p>
+<div class="credits" id="team-credits">
+<div class="credit">
+<strong>Maël Perrot</strong>
+<span>Game Programmer</span>
+<p data-fr="Replay · Audio · Contrôleur · Animation" data-en="Replay · Audio · Controller · Animation">Replay · Audio · Contrôleur · Animation</p>
+</div>
+</div>
+</section>
+<section class="section-shell project-section" id="resources">
+<p class="eyebrow" data-fr="05 / VERSIONS" data-en="05 / VERSIONS">05 / VERSIONS</p>
+<h2 data-fr="Versions du jeu" data-en="Game versions">Versions du jeu</h2>
+<div class="resource-list">
+<div>
+<strong data-fr="Version Game Jam" data-en="Game Jam build">Version Game Jam</strong>
+<p data-fr="Version originale présentée lors du Game Jam." data-en="Original build presented at the Game Jam.">Version originale présentée lors du Game Jam.</p>
+<div id="download-link" hidden>
+</div>
+</div>
+<div>
+<strong data-fr="Version peaufinée" data-en="Polished edition">Version peaufinée</strong>
+<p data-fr="Nous prévoyons de retravailler le projet à l’avenir." data-en="We plan to revisit and polish the project in the future.">Nous prévoyons de retravailler le projet à l’avenir.</p>
+</div>
+</div>
+</section>
+<nav class="next-project section-shell" aria-label="Project navigation">
+<a href="../../index.html#projects">
+<span data-fr="← Retour aux projets" data-en="← Back to projects">← Retour aux projets</span>
+</a>
+</nav>
+</main>
+<footer class="project-footer">
+<div class="section-shell">
+<span>© Maël Perrot · ZephFR.dev</span>
+<a href="../../index.html">ZephFR.dev</a>
+</div>
+</footer>
+</body>
+</html>

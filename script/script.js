@@ -48,7 +48,7 @@ nineLivesDescription:
     "à la première place. Développement du Character " +
     "Controller, du replay et du système audio.",
 
-nineLivesButton: "Voir la distinction ↗",
+nineLivesButton: "Voir le projet ↗",
 
 swarmzDescription:
     "Shoot'em up 2D avec pathfinding, comportements " +
@@ -180,7 +180,7 @@ nineLivesDescription:
     "I developed the character controller, clone replay " +
     "system and audio interactions.",
 
-nineLivesButton: "View Achievement ↗",
+nineLivesButton: "View Project ↗",
 
 swarmzDescription:
     "2D top-down shooter featuring enemy pathfinding, " +
@@ -429,13 +429,13 @@ const skillProjects = {
     nineLives: {
         name: "9 Lives Ago",
         descriptionKey: "skillNineLives",
-        url: null
+        url: "projects/NineLivesAgo/"
     },
 
     swarmz: {
         name: "SwarmZ",
         descriptionKey: "skillSwarmz",
-        url: null
+        url: "projects/SwarmZ/"
     },
 
     grappling: {
