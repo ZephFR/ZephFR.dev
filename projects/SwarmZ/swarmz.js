@@ -159,6 +159,9 @@ aiHeavyText:
             "Teste le jeu ou découvre la documentation " +
             "de conception associée au projet.",
 
+        godText: "Lisez le GOD (Game Overview Document) pour découvrir les détails de conception du projet.",
+        readGOD: "Lire le GOD ↗",
+
         godPending:
             "Document PDF à ajouter après vérification " +
             "des autorisations de partage.",
@@ -324,6 +327,7 @@ aiHeavyText:
             "design documentation.",
 
 
+        godText: "Read the GOD (Game Overview Document) to explore the project’s design details.",
         readGOD:
             "Read the GOD ↗",
 
